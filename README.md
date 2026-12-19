@@ -1,116 +1,99 @@
-\# EXHASEAR – AI-Powered Examination Hall Seating Arrangement System
+# EXHASEAR – AI-Powered Examination Hall Seating Arrangement System
 
-An intelligent examination management application designed to automate examination hall seating arrangements using Python and AI technologies.
+An intelligent examination management system designed to simplify and automate examination hall seating arrangements using Python and AI technologies.
 
-\## Overview
+## Overview
 
-EXHASEAR is an academic project developed to simplify the process of allocating students to examination halls. It helps organize student information, manage examination halls, and generate seating arrangements efficiently.
+EXHASEAR is an AI-powered academic project developed to improve the management of examination hall seating arrangements. The application helps organize student information, manage examination halls, and generate structured seating allocations.
 
-\## Key Features
+By combining Python-based application development with TensorFlow integration, the project explores how automation and AI technologies can support examination management.
 
-\- Student information management
+## Key Features
 
-\- Examination hall management
+- **Student Management** – Organize and manage student information.
+- **Hall Management** – Maintain examination hall details and capacity.
+- **Automated Seat Allocation** – Generate organized examination seating arrangements.
+- **AI Integration** – Incorporate TensorFlow-based machine learning technology.
+- **Seating Visualization** – View generated seating arrangements.
+- **Data Management** – Work with CSV and JSON data.
+- **Report Generation** – Support examination seating information and reporting.
 
-\- Automated seating allocation
-
-\- Organized seating arrangements
-
-\- CSV-based data management
-
-\- AI integration using TensorFlow
-
-\- Seating arrangement visualization
-
-\## Technology Stack
+## Technology Stack
 
 | Category | Technologies |
-
 |---|---|
-
 | Programming Language | Python |
-
 | AI / Machine Learning | TensorFlow, Keras |
-
 | Backend | Flask |
-
 | GUI | Tkinter |
-
 | Data Processing | Pandas, NumPy |
-
 | Frontend | HTML, CSS, JavaScript |
-
 | Data Storage | CSV, JSON |
 
-\## Project Structure
+## Project Structure
 
-The project contains Python modules, backend components, configuration files, and student and hall data files.
+The project is organized into application modules, backend components, interface files, and data resources.
 
-\## Getting Started
+```text
+EXHASEAR/
+├── Python application files
+├── Flask backend
+├── Tkinter interface
+├── HTML / CSS / JavaScript files
+├── Student and hall data
+├── Configuration files
+└── README.md
+```
 
-\### 1. Clone the repository
+## Getting Started
+
+### 1. Clone the Repository
 
 ```bash
-
 git clone https://github.com/arya-m-mern/EXHASEAR.git
-
 ```
 
-\### 2. Navigate to the project folder
+### 2. Navigate to the Project Folder
 
 ```bash
-
 cd EXHASEAR
-
 ```
 
-\### 3. Install dependencies
+### 3. Install Dependencies
+
+If the project includes a `requirements.txt` file:
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-\### 4. Run the application
+### 4. Run the Application
 
-Check the project entry point and run the appropriate Python file.
+Run the main Python application file using the entry point provided in the project.
 
 ## Application Screenshots
 
-### Login Page
+Screenshots of the application interface, student management, and generated seating arrangements can be viewed in the repository's `screenshots` folder.
 
-![Login Page](screenshots/login.png)
+## Project Information
 
-### Dashboard
+- **Project Name:** EXHASEAR
+- **Project Type:** Academic Project
+- **Degree:** Bachelor of Computer Applications (BCA)
+- **Domain:** Examination Management and Artificial Intelligence
+- **Primary Language:** Python
 
-![Dashboard](screenshots/dashboard.png)
+## Author
 
-### Seating Arrangement
+**Arya M**
 
-![Seating Arrangement](screenshots/seating-arrangement.png)
+- GitHub: [arya-m-mern](https://github.com/arya-m-mern)
+- LinkedIn: [Arya M](https://www.linkedin.com/in/arya-m-15848a401/)
 
-### User Interface
+## Project Repository
 
-![User Interface](screenshots/user-interface.png)
+[View EXHASEAR on GitHub](https://github.com/arya-m-mern/EXHASEAR)
 
-### CSV Data Management
+---
 
-![CSV Data](screenshots/csv-data.png)
-\## Project Information
-
-\- Project Name: EXHASEAR
-
-\- Project Type: Academic Project
-
-\- Degree: Bachelor of Computer Applications (BCA)
-
-\- Programming Language: Python
-
-\## Author
-
-\*\*Arya M\*\*
-
-GitHub: https://github.com/arya-m-mern
-
-LinkedIn: https://www.linkedin.com/in/arya-m-15848a401/
+Developed as an individual BCA academic project.
