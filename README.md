@@ -1,24 +1,12 @@
-
-
 \# EXHASEAR – AI-Powered Examination Hall Seating Arrangement System
-
-
 
 An intelligent examination management application designed to automate examination hall seating arrangements using Python and AI technologies.
 
-
-
 \## Overview
-
-
 
 EXHASEAR is an academic project developed to simplify the process of allocating students to examination halls. It helps organize student information, manage examination halls, and generate seating arrangements efficiently.
 
-
-
 \## Key Features
-
-
 
 \- Student information management
 
@@ -34,11 +22,7 @@ EXHASEAR is an academic project developed to simplify the process of allocating 
 
 \- Seating arrangement visualization
 
-
-
 \## Technology Stack
-
-
 
 | Category | Technologies |
 
@@ -58,23 +42,13 @@ EXHASEAR is an academic project developed to simplify the process of allocating 
 
 | Data Storage | CSV, JSON |
 
-
-
 \## Project Structure
-
-
 
 The project contains Python modules, backend components, configuration files, and student and hall data files.
 
-
-
 \## Getting Started
 
-
-
 \### 1. Clone the repository
-
-
 
 ```bash
 
@@ -82,11 +56,7 @@ git clone https://github.com/arya-m-mern/EXHASEAR.git
 
 ```
 
-
-
 \### 2. Navigate to the project folder
-
-
 
 ```bash
 
@@ -94,11 +64,7 @@ cd EXHASEAR
 
 ```
 
-
-
 \### 3. Install dependencies
-
-
 
 ```bash
 
@@ -106,19 +72,29 @@ pip install -r requirements.txt
 
 ```
 
-
-
 \### 4. Run the application
-
-
 
 Check the project entry point and run the appropriate Python file.
 
+## Application Screenshots
 
+### Login Screen
+
+![Login Screen](screenshots/login.png)
+
+### Main Dashboard
+
+![Main Dashboard](screenshots/dashboard.png)
+
+### Seating Arrangement
+
+![Seating Arrangement](screenshots/seating-arrangement.png)
+
+### Generated Report
+
+![Generated Report](screenshots/report.png)
 
 \## Project Information
-
-
 
 \- Project Name: EXHASEAR
 
@@ -128,21 +104,10 @@ Check the project entry point and run the appropriate Python file.
 
 \- Programming Language: Python
 
-
-
 \## Author
-
-
 
 \*\*Arya M\*\*
 
-
-
 GitHub: https://github.com/arya-m-mern
 
-
-
 LinkedIn: https://www.linkedin.com/in/arya-m-15848a401/
-
-
-
