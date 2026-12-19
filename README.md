@@ -78,22 +78,25 @@ Check the project entry point and run the appropriate Python file.
 
 ## Application Screenshots
 
-### Login Screen
+### Login Page
 
-![Login Screen](screenshots/login.png)
+![Login Page](screenshots/login.png)
 
-### Main Dashboard
+### Dashboard
 
-![Main Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### Seating Arrangement
 
 ![Seating Arrangement](screenshots/seating-arrangement.png)
 
-### Generated Report
+### User Interface
 
-![Generated Report](screenshots/report.png)
+![User Interface](screenshots/user-interface.png)
 
+### CSV Data Management
+
+![CSV Data](screenshots/csv-data.png)
 \## Project Information
 
 \- Project Name: EXHASEAR
