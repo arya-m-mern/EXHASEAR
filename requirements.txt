@@ -1,0 +1,20 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+requests==2.31.0
+```
+
+## Step 2: Create the backend folder structure
+
+Create a folder called `backend` in your project directory and create `app.py` inside it:
+```
+C:\Users\Arya.M\OUR PROJECT\
+├── backend\
+│   └── app.py
+├── requirements.txt
+├── main.py
+├── splash.py
+├── userinter.py
+├── datacsv.py
+├── seatallocate.py
+├── hall.py
+└── students.csv

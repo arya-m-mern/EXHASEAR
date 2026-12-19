@@ -1,0 +1,34 @@
+{
+    "III BCOM": {
+        "capacity": 45,
+        "rows": 5,
+        "columns": 3,
+        "confirmed": true,
+        "details_set": true,
+        "frozen": false
+    },
+    "III BBA": {
+        "capacity": 45,
+        "rows": 5,
+        "columns": 3,
+        "confirmed": true,
+        "details_set": true,
+        "frozen": false
+    },
+    "III BCA": {
+        "capacity": 45,
+        "rows": 5,
+        "columns": 3,
+        "confirmed": true,
+        "details_set": true,
+        "frozen": false
+    },
+    "III BA": {
+        "capacity": 45,
+        "rows": 5,
+        "columns": 3,
+        "confirmed": true,
+        "details_set": true,
+        "frozen": true
+    }
+}
